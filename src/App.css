@@ -1,0 +1,44 @@
+.app-container { 
+    text-align: center; 
+    padding: 20px; 
+}
+
+.main-content-wrapper {
+    max-width: 1000px; 
+    margin: 0 auto; 
+    padding-top: 50px; 
+}
+
+.app-header {
+    margin-bottom: 10px; 
+}
+.header-title { 
+    font-size: 2.5em; 
+    color: #1e3a8a; 
+    font-weight: 800;
+}
+
+.top-right-controls {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    z-index: 100;
+}
+
+.user-welcome {
+    font-size: 1.2em;
+    color: #444;
+    margin-bottom: 30px;
+}
+.user-name {
+    font-weight: 700;
+    color: #007bff;
+}
+
+.logout-btn { 
+    background-color: #ef4444; 
+    color: white; 
+}
+.logout-btn:hover {
+    background-color: #dc2626;
+}
